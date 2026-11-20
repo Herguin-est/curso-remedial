@@ -1,0 +1,1 @@
+export const mymsg = 'this is a module'
