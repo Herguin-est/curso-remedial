@@ -1,4 +1,4 @@
-import {Point} from '../../../mggo/geometry/Point.js'
+import {Point} from '../../../hacm/geometry/Point.js'
 
 let p1 = new Point(3,2)
 let o = new Point()

@@ -1,4 +1,4 @@
-import {Robot} from '../../../mggo/oo/Robot.js'
+import {Robot} from '../../../hacm/oo/Robot.js'
 
 let r1 = new Robot('Eva01', 'Caminar')
 let r2 = new Robot('Lancelot', 'Bailar')

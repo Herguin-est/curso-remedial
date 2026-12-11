@@ -1,8 +1,8 @@
-import {Class} from '../../mggo/oo/Class.js'
+import {Class} from '../../hacm/oo/Class.js'
 
 let c = new Class()
 console.log(c.name)
 c.walk()
 
-c.setName('mggo')
+c.setName('hacm')
 console.log(c.name)

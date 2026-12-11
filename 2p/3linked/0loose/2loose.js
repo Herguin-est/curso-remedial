@@ -1,7 +1,3 @@
-//
-// 
-//
-
 let node1 = {
  data: null,
  next: null

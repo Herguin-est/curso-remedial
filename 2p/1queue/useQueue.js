@@ -1,4 +1,4 @@
-import {Queue} from '../../mggo/queue/Queue.js'
+import {Queue} from '../../hacm/queue/Queue.js'
 
 var q = new Queue();
 q.enqueue("Meredith");

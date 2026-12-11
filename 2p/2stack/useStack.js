@@ -1,4 +1,4 @@
-import {Stack} from '../../mggo/stack/Stack.js'
+import {Stack} from '../../hacm/stack/Stack.js'
 
 var s = new Stack();
 s.push("David");
